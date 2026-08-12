@@ -29,7 +29,7 @@ export default function Admin() {
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === 'admin123' || password === 'bilkent') {
+    if (password === '1917diyalektik.' || password === 'devrimvesosyalizm1917.') {
       setIsAuthenticated(true);
     } else {
       alert('Unauthorized access attempt logged.');
