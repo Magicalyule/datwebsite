@@ -66,28 +66,28 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </Link>
               </div>
 
-      {/* Center Logo */}
-      <div className="shrink-0 flex justify-center z-10">
-        <Link to="/" className="group block outline-none">
-          <div className="h-10 md:h-12 w-auto flex items-center justify-center transition-all duration-500 rounded-sm overflow-hidden relative">
-            <img 
-              src="/logo.png" 
-              alt="DAT" 
-              className="h-full w-auto object-contain opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
-              onError={(e) => {
-                e.currentTarget.style.display = 'none';
-                const parent = e.currentTarget.parentElement;
-                if (parent && !parent.querySelector('span')) {
-                  const span = document.createElement('span');
-                  span.textContent = 'DAT';
-                  span.className = 'text-[11px] font-bold text-[#9b87f5] tracking-tighter';
-                  parent.appendChild(span);
-                }
-              }}
-            />
-          </div>
-        </Link>
-      </div>
+     {/* Center Logo */}
+<div className="shrink-0 flex justify-center z-10">
+  <Link to="/" className="group block outline-none">
+    <div className="h-10 md:h-12 w-auto flex items-center justify-center transition-all duration-500 rounded-sm overflow-hidden relative">
+      <img 
+        src={`${import.meta.env.BASE_URL}logo.png`} 
+        alt="DAT" 
+        className="h-full w-auto object-contain opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
+        onError={(e) => {
+          e.currentTarget.style.display = 'none';
+          const parent = e.currentTarget.parentElement;
+          if (parent && !parent.querySelector('span')) {
+            const span = document.createElement('span');
+            span.textContent = 'DAT';
+            span.className = 'text-[11px] font-bold text-[#9b87f5] tracking-tighter';
+            parent.appendChild(span);
+          }
+        }}
+      />
+    </div>
+  </Link>
+</div>
 
 
               {/* Right Nav */}
