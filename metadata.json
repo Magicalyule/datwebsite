@@ -1,0 +1,6 @@
+{
+  "name": "Diyalektik Araştırmalar Topluluğu",
+  "description": "A web platform for a student society featuring a blog for peer-reviewed essays, event announcements, and an administration dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
